@@ -1,0 +1,15 @@
+{
+    "hello world" : "أهلا بالعالم",
+    "Giza Governorate" : "محافظة الجيزة",
+    "maximum temperature" : "درجة الحرارة الكبرى",
+    "minimum temperature" : "درجة الحرارة الصغرى",
+    "clear sky" : "سماء صافية",
+    "few clouds" : "غيوم قليلة",
+    "scattered clouds" : "غيوم متفرقة",
+    "broken clouds" : "غيوم متقطعة",
+    "shower rain" : "أمطار غزيرة",
+    "rain" : "مطر",
+    "thunderstorm" : "عاصفة رعدية",
+    "snow" : "ثلج",
+    "mist" : "ضباب"
+}
